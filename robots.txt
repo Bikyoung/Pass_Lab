@@ -1,0 +1,13 @@
+# robots.txt for PASSLAB
+# https://bk-passlab.netlify.app/
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://bk-passlab.netlify.app/sitemap.xml
+
+# Disallow specific paths if needed (currently none)
+# Disallow: /admin/
+# Disallow: /private/
+
